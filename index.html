@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Brucelee Pictures</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+
+    <nav>
+
+    <img src="images/logo.png" alt="Brucelee Pictures Logo">
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+</nav>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <video autoplay muted loop playsinline class="hero-video">
+
+        <source src="videos/wedding.mp4" type="video/mp4">
+
+    </video>
+
+    <div class="hero-content">
+
+        <h1>Brucelee Pictures</h1>
+
+        <h2>Cinematic Wedding Films & Photography</h2>
+
+        <p>Every Love Story Deserves a Timeless Frame</p>
+
+        <a href="#portfolio" class="btn">
+            View Portfolio
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- PORTFOLIO -->
+
+<section class="portfolio" id="portfolio">
+
+    <h1>Our Portfolio</h1>
+
+    <div class="gallery">
+
+        <img src="images/wedding1.jpg">
+        <img src="images/wedding2.jpg">
+        <img src="images/wedding3.jpg">
+
+    </div>
+    
+
+</section>
+
+
+<!-- CINEMATIC FILMS -->
+
+<section class="films">
+
+    <h1>Cinematic Wedding Films</h1>
+
+    <section class="films">
+
+    <h1>Cinematic Wedding Films</h1>
+
+    <div class="film-gallery">
+
+        <a href="https://youtu.be/TvKjalzAal4"
+           target="_blank"
+           class="film-card">
+
+            <img src="https://img.youtube.com/vi/TvKjalzAal4/maxresdefault.jpg">
+
+            <div class="play-button">▶</div>
+
+            <h2>Cinematic Wedding Film 1</h2>
+
+        </a>
+
+
+        <a href="https://youtu.be/1HGRxOowpd4"
+           target="_blank"
+           class="film-card">
+
+            <img src="https://img.youtube.com/vi/1HGRxOowpd4/maxresdefault.jpg">
+
+            <div class="play-button">▶</div>
+
+            <h2>Cinematic Wedding Film 2</h2>
+
+        </a>
+
+
+        <a href="https://youtu.be/IRaF_mjiHZg"
+           target="_blank"
+           class="film-card">
+
+            <img src="https://img.youtube.com/vi/IRaF_mjiHZg/maxresdefault.jpg">
+
+            <div class="play-button">▶</div>
+
+            <h2>Cinematic Wedding Film 3</h2>
+
+        </a>
+
+    </div>
+
+</section>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="services" id="services">
+
+    <h1>Our Services</h1>
+
+    <div class="service-box">
+
+        <div class="card">
+
+            <img src="images/wedding-film.jpg"
+                 alt="Wedding Films">
+
+            <h2>Wedding Films</h2>
+
+            <p>
+                Cinematic wedding stories captured beautifully.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="images/photography.jpg"
+                 alt="Wedding Photography">
+
+            <h2>Photography</h2>
+
+            <p>
+                Beautiful moments preserved forever.
+            </p>
+
+        </div>
+
+
+        <div class="card">
+
+            <img src="images/prewedding.jpg"
+                 alt="Pre Wedding">
+
+            <h2>Pre-Wedding</h2>
+
+            <p>
+                Beautiful couple stories with cinematic style.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+    <h1>Contact Us</h1>
+
+    <p>📞 +91 6362611513</p>
+
+    <p>📧 anupkumar04387@gmail.com</p>
+
+    <p>📍 Shivamogga, India</p>
+
+    <a href="https://wa.me/916362611513"
+       class="btn"
+       target="_blank">
+
+        Book Now
+
+    </a>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 Brucelee Pictures | All Rights Reserved
+    </p>
+
+</footer>
+
+
+<!-- PHOTO LIGHTBOX -->
+
+<div id="lightbox">
+
+    <span id="close">&times;</span>
+
+    <img id="lightbox-img">
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+    /* PHOTO LIGHTBOX */
+
+    const galleryImages =
+        document.querySelectorAll(".gallery img");
+
+    const lightbox =
+        document.getElementById("lightbox");
+
+    const lightboxImg =
+        document.getElementById("lightbox-img");
+
+    const closeBtn =
+        document.getElementById("close");
+
+
+    galleryImages.forEach(function(image) {
+
+        image.addEventListener("click", function() {
+
+            lightbox.style.display = "flex";
+
+            lightboxImg.src = image.src;
+
+        });
+
+    });
+
+
+    closeBtn.addEventListener("click", function() {
+
+        lightbox.style.display = "none";
+
+    });
+
+
+    lightbox.addEventListener("click", function(event) {
+
+        if (event.target === lightbox) {
+
+            lightbox.style.display = "none";
+
+        }
+
+    });
+
+
+    /* VIDEO LIGHTBOX */
+
+    const videos =
+        document.querySelectorAll(".video-gallery video");
+
+    const videoLightbox =
+        document.getElementById("videoLightbox");
+
+    const largeVideo =
+        document.getElementById("largeVideo");
+
+    const videoClose =
+        document.getElementById("videoClose");
+
+
+    videos.forEach(function(video) {
+
+        video.addEventListener("click", function() {
+
+            const source =
+                video.querySelector("source");
+
+            largeVideo.src = source.src;
+
+            videoLightbox.style.display = "flex";
+
+            largeVideo.play();
+
+        });
+
+    });
+
+
+    videoClose.addEventListener("click", function() {
+
+        largeVideo.pause();
+
+        largeVideo.src = "";
+
+        videoLightbox.style.display = "none";
+
+    });
+
+
+    videoLightbox.addEventListener("click", function(event) {
+
+        if (event.target === videoLightbox) {
+
+            largeVideo.pause();
+
+            largeVideo.src = "";
+
+            videoLightbox.style.display = "none";
+
+        }
+
+    });
+
+</script>
+
+
+</body>
+
+</html>
